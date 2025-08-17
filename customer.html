@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الزبائن - منصة التوصيل</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>قسم الزبائن</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="courier.html">المندوبين</a>
+            <a href="admin.html">الإدارة</a>
+        </nav>
+    </header>
+    <main>
+        <section class="order-section">
+            <h2>اطلب الآن</h2>
+            <form id="orderForm">
+                <label>الاسم:</label>
+                <input type="text" id="customerName" required>
+                <label>العنوان:</label>
+                <input type="text" id="customerAddress" required>
+                <label>الطلب:</label>
+                <input type="text" id="customerOrder" required>
+                <button type="submit" class="btn">إرسال الطلب</button>
+            </form>
+            <div id="ordersList">
+                <h3>الطلبات الحالية:</h3>
+                <ul></ul>
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
